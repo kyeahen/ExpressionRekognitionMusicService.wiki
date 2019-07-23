@@ -1,0 +1,29 @@
+# 표정인식 API
+
+|메소드|내용|설명|
+|------|---|---|
+|GET|/api/music/{emotion}|기분에 알맞는 음악 추천 리스트를 반환합니다.|
+
+### 요청 바디
+
+```javascript
+{
+    "emotion" : "HAPPY"
+}
+```
+
+### 응답 바디
+
+```javascript
+[
+  {
+    "id": 1,
+    "singer": "EXO",
+    "title": "LOVESHOT",
+    "emotion": "HAPPY, SURPRISED, SAD",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGB_L2sWU53M9j-XSDkZzIM8dT72hTPY2km1X4bX2STlCGj_Hh",
+    "url": "RgWGNi6O7TM"
+  }
+]
+```
+
