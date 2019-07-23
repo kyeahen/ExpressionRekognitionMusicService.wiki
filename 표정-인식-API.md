@@ -1,4 +1,3 @@
-# 표정 인식 API
 
 `BASE URL : 여러분들이 생성한 EC2의 퍼블릭 DNS or IPv4 퍼블릭 IP:3000`
 
