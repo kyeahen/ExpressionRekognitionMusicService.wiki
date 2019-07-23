@@ -7,14 +7,6 @@
 |------|---|---|
 |GET|/api/music/{emotion}|기분에 알맞는 음악 추천 리스트를 반환합니다.|
 
-### 요청 바디
-
-```javascript
-{
-    "emotion" : "HAPPY"
-}
-```
-
 ### 응답 바디
 
 ```javascript
