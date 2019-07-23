@@ -1,6 +1,6 @@
 # 음악 추천 API
 
-`BASE URL : 여러분들이 생성한 EC2의 퍼블릭 DNS or IPv4 퍼블릭 IP:3000`
+### BASE URL : 13.125.219.247:3000
 
 <br/>
 
